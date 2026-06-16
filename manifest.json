@@ -1,0 +1,35 @@
+{
+  "name": "防詐 AI Pro 名稱版",
+  "short_name": "防詐AI",
+  "description": "30題防詐騙互動學習遊戲 PWA，加入玩家名稱與跳到結果功能，不記錄未作答題目。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#f2f2f7",
+  "theme_color": "#007aff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "games",
+    "security"
+  ],
+  "lang": "zh-Hant-HK"
+}
